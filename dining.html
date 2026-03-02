@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dining & Lounge | Lone Travels</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">LT</span>
+                <div class="logo__text">
+                    <span class="logo__title">Lone Travels</span>
+                    <span class="logo__subtitle">Lone Resort &amp; Spa</span>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html#hero" class="nav__link">Home</a></li>
+                    <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                    <li><a href="dining.html" class="nav__link nav__link--btn">Dining</a></li>
+                    <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+                </ul>
+
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== DINING HERO ===== -->
+    <section class="menu-hero">
+        <div class="menu-hero__overlay"></div>
+        <div class="container menu-hero__content">
+            <h1 class="menu-hero__title">Dining &amp; Lounge</h1>
+            <p class="menu-hero__subtitle">
+                From sunrise breakfasts to candle-lit dinners, our chefs blend local flavors with global classics.
+            </p>
+            <div class="menu-hero__tags">
+                <span><i class="fa-solid fa-utensils"></i> All-day dining</span>
+                <span><i class="fa-solid fa-martini-glass-citrus"></i> Signature cocktails</span>
+                <span><i class="fa-solid fa-seedling"></i> Vegetarian options</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU SECTION ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="menu-header reveal-on-scroll">
+                <h2 class="section__title">Chef’s Selection</h2>
+                <p class="section__subtitle">
+                    Explore our most loved dishes. Prices are per plate and inclusive of taxes.
+                </p>
+
+                <div class="menu-filters">
+                    <button class="menu-filter-btn is-active" data-filter="all">All</button>
+                    <button class="menu-filter-btn" data-filter="signature">Signature</button>
+                    <button class="menu-filter-btn" data-filter="main">Mains</button>
+                    <button class="menu-filter-btn" data-filter="veg">Vegetarian</button>
+                    <button class="menu-filter-btn" data-filter="dessert">Desserts</button>
+                    <button class="menu-filter-btn" data-filter="drink">Drinks</button>
+                </div>
+            </div>
+
+            <div class="menu-grid">
+                <!-- 1. Nyama Choma Platter -->
+                <article class="dish-card reveal-on-scroll" data-category="signature main">
+                    <div class="dish-card__image-wrap">
+                        <!-- Replace with your image -->
+                        <img src="images/dining-nyama-choma.jpg" alt="Nyama Choma Platter" />
+                        <span class="dish-card__badge">Signature</span>
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Nyama Choma Platter</h3>
+                            <span class="dish-card__price">Ksh 2,200</span>
+                        </div>
+                        <p>
+                            Charcoal-grilled selection of marinated beef and goat, served with kachumbari, ugali and spicy house sauce.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-fire"></i> Medium spicy</span>
+                            <span><i class="fa-solid fa-user-group"></i> Serves 2</span>
+                            <span><i class="fa-solid fa-clock"></i> 25 mins</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Coconut Pilau -->
+                <article class="dish-card reveal-on-scroll" data-category="main">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-coconut-pilau.jpg" alt="Coconut Pilau" />
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Coconut Pilau</h3>
+                            <span class="dish-card__price">Ksh 1,400</span>
+                        </div>
+                        <p>
+                            Fragrant spiced rice cooked in coconut milk with tender beef pieces, served with fresh tomato salsa.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-bowl-food"></i> Swahili classic</span>
+                            <span><i class="fa-solid fa-clock"></i> 20 mins</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Grilled Nile Perch -->
+                <article class="dish-card reveal-on-scroll" data-category="signature main">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-nile-perch.jpg" alt="Grilled Nile Perch" />
+                        <span class="dish-card__badge">Chef’s pick</span>
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Grilled Nile Perch</h3>
+                            <span class="dish-card__price">Ksh 1,800</span>
+                        </div>
+                        <p>
+                            Lake-fresh fillet grilled with lemon-herb butter, served with sautéed vegetables and mashed potatoes.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-fish"></i> Fresh catch</span>
+                            <span><i class="fa-solid fa-leaf"></i> Light &amp; healthy</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. Garden Veggie Curry (V) -->
+                <article class="dish-card reveal-on-scroll" data-category="veg main">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-veggie-curry.jpg" alt="Garden Veggie Curry" />
+                        <span class="dish-card__badge dish-card__badge--veg">Vegetarian</span>
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Garden Veggie Curry (V)</h3>
+                            <span class="dish-card__price">Ksh 1,250</span>
+                        </div>
+                        <p>
+                            Seasonal vegetables simmered in a creamy coconut curry, served with steamed basmati rice and chapati.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-pepper-hot"></i> Mild</span>
+                            <span><i class="fa-solid fa-seedling"></i> 100% vegetarian</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Lone Burger Stack -->
+                <article class="dish-card reveal-on-scroll" data-category="main">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-burger.jpg" alt="Lone Burger Stack" />
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Lone Burger Stack</h3>
+                            <span class="dish-card__price">Ksh 1,600</span>
+                        </div>
+                        <p>
+                            Double beef patty, cheddar, caramelized onions and house sauce in a brioche bun, served with fries.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-burger"></i> Guest favourite</span>
+                            <span><i class="fa-solid fa-clock"></i> 18 mins</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Sunrise Breakfast Platter -->
+                <article class="dish-card reveal-on-scroll" data-category="main veg">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-breakfast.jpg" alt="Sunrise Breakfast Platter" />
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Sunrise Breakfast Platter</h3>
+                            <span class="dish-card__price">Ksh 1,350</span>
+                        </div>
+                        <p>
+                            Farm eggs, grilled tomatoes, sausages, hash browns, toast and seasonal fruit with fresh juice.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-sun"></i> Served 6am – 11am</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Tropical Fruit Cheesecake -->
+                <article class="dish-card reveal-on-scroll" data-category="dessert">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-cheesecake.jpg" alt="Tropical Fruit Cheesecake" />
+                        <span class="dish-card__badge">Dessert</span>
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Tropical Fruit Cheesecake</h3>
+                            <span class="dish-card__price">Ksh 900</span>
+                        </div>
+                        <p>
+                            Baked vanilla cheesecake topped with passion fruit, mango and a touch of lime zest.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-ice-cream"></i> Perfect to share</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Warm Chocolate Lava Cake -->
+                <article class="dish-card reveal-on-scroll" data-category="dessert">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-lava-cake.jpg" alt="Warm Chocolate Lava Cake" />
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Warm Chocolate Lava Cake</h3>
+                            <span class="dish-card__price">Ksh 950</span>
+                        </div>
+                        <p>
+                            Soft chocolate cake with a molten center, served with vanilla ice cream and berry coulis.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-star"></i> Best seller</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 9. Passion Mojito Mocktail -->
+                <article class="dish-card reveal-on-scroll" data-category="drink">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-passion-mojito.jpg" alt="Passion Mojito Mocktail" />
+                        <span class="dish-card__badge">Mocktail</span>
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>Passion Mojito Mocktail</h3>
+                            <span class="dish-card__price">Ksh 650</span>
+                        </div>
+                        <p>
+                            Fresh mint, lime, passion fruit and soda over crushed ice – zero alcohol, full refreshment.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-martini-glass-citrus"></i> Non-alcoholic</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 10. House Pour Cocktail -->
+                <article class="dish-card reveal-on-scroll" data-category="drink">
+                    <div class="dish-card__image-wrap">
+                        <img src="images/dining-house-cocktail.jpg" alt="House Pour Cocktail" />
+                    </div>
+                    <div class="dish-card__body">
+                        <div class="dish-card__top-row">
+                            <h3>House Pour Cocktail</h3>
+                            <span class="dish-card__price">Ksh 900</span>
+                        </div>
+                        <p>
+                            Bartender’s rotating creation using seasonal fruits and premium spirits. Ask your host for today’s mix.
+                        </p>
+                        <div class="dish-card__meta">
+                            <span><i class="fa-solid fa-wine-glass"></i> Contains alcohol</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--accent">
+        <div class="container rooms-cta reveal-on-scroll">
+            <h2 class="section__title section__title--light">Reserve a Table</h2>
+            <p class="section__subtitle section__subtitle--light">
+                Celebrating something special? Let us know your date, time and preferences and we’ll prepare the perfect setting.
+            </p>
+            <a href="index.html#contact" class="btn btn--primary">Book via Contact Form</a>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <span class="logo__mark logo__mark--small">LT</span>
+                <span>Lone Travels · Lone Resort &amp; Spa</span>
+            </div>
+            <div class="footer__info">
+                <span>&copy; <span id="year_dining"></span> All rights reserved.</span>
+                <span>Nyeri – Nanyuki Junction, Kenya</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JS: nav, filters, scroll reveal, year ===== -->
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav__toggle');
+        const navList = document.querySelector('.nav__list');
+        if (navToggle && navList) {
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('nav__toggle--open');
+                navList.classList.toggle('nav__list--open');
+            });
+        }
+
+        // Footer year
+        const yearDining = document.getElementById('year_dining');
+        if (yearDining) yearDining.textContent = new Date().getFullYear();
+
+        // Menu filters
+        const menuFilterBtns = document.querySelectorAll('.menu-filter-btn');
+        const dishCards = document.querySelectorAll('.dish-card');
+
+        menuFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                menuFilterBtns.forEach(b => b.classList.remove('is-active'));
+                btn.classList.add('is-active');
+
+                dishCards.forEach(card => {
+                    const categories = card.dataset.category.split(' ');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        card.classList.remove('is-hidden');
+                    } else {
+                        card.classList.add('is-hidden');
+                    }
+                });
+            });
+        });
+
+        // Scroll reveal animations
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.2 }
+        );
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

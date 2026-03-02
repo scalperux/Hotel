@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lone Travels | Lone Resort & Spa</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ============ HEADER / NAVBAR ============ -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">LT</span>
+                <div class="logo__text">
+                    <span class="logo__title">Lone Travels</span>
+                    <span class="logo__subtitle">Lone Resort &amp; Spa</span>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link">Home</a></li>
+                    <li><a href="#about" class="nav__link">About</a></li>
+                    <li><a href="#highlights" class="nav__link">Highlights</a></li>
+                    <li><a href="#gallery" class="nav__link">Gallery</a></li>
+                     <li><a href="#activities" class="nav__link">Activities</a></li>
+                    <li><a href="#contact" class="nav__link nav__link--btn">Contact</a></li>
+                </ul>
+
+                <!-- Mobile Menu Button -->
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============ HERO / FRONT PAGE ============ -->
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <!-- Replace this background in CSS with your own image -->
+        <div class="container hero__content">
+            <p class="hero__eyebrow">Nyeri – Nanyuki Junction · Kenya</p>
+            <h1 class="hero__title">A Peaceful Haven for Comfort &amp; Luxury</h1>
+            <p class="hero__subtitle">
+                Discretely tucked at the edge of a mini-forest, Lone Resort &amp; Spa blends nature and style for an unforgettable stay.
+            </p>
+
+            <div class="hero__buttons">
+                <a href="#contact" class="btn btn--primary">Book Your Stay</a>
+                <a href="#about" class="btn btn--ghost">Explore the Resort</a>
+            </div>
+
+            <div class="hero__info">
+                <div class="hero__info-item">
+                    <i class="fa-solid fa-bed"></i>
+                    <span>100+ Rooms &amp; Suites</span>
+                </div>
+                <div class="hero__info-item">
+                    <i class="fa-solid fa-water-ladder"></i>
+                    <span>Infinity Pool</span>
+                </div>
+                <div class="hero__info-item">
+                    <i class="fa-solid fa-spa"></i>
+                    <span>Signature Spa</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section class="section section--light" id="about">
+        <div class="container section__grid section__grid--reverse">
+            <div class="section__text">
+                <h2 class="section__title">Where Nature Meets Urban Elegance</h2>
+                <p class="section__subtitle">
+                    Lone Resort &amp; Spa is your escape from the hustle and bustle, perfectly positioned at the
+                    Nyeri–Nanyuki junction.
+                </p>
+                <p>
+                    Boasting over 100 elegant rooms, multiple on-site restaurants, a vibrant lounge bar,
+                    modern conference spaces, a massive pool and expansive gardens, the resort is ideal
+                    for business travellers, families and holiday seekers alike.
+                </p>
+                <p>
+                    Whether you stay for a night or a week, you’ll feel a unique sense of calm, surrounded
+                    by lush greenery, refined decor and warm Kenyan hospitality.
+                </p>
+
+                <ul class="list">
+                    <li><i class="fa-solid fa-check"></i> Perfect for business retreats &amp; events</li>
+                    <li><i class="fa-solid fa-check"></i> Family-friendly activities for all ages</li>
+                    <li><i class="fa-solid fa-check"></i> Easy access to Nanyuki, Mt. Kenya &amp; surrounding attractions</li>
+                </ul>
+            </div>
+
+            <div class="section__media">
+                <div class="image-stack">
+                    <!-- Use your own images here -->
+                    <img src="images/pool.jpg" alt="Resort pool at sunset" class="image-stack__item image-stack__item--top" />
+                    <img src="images/lobby.jpg" alt="Resort lobby interior" class="image-stack__item image-stack__item--bottom" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ HIGHLIGHTS / FEATURES ============ -->
+    <div class="cards">
+    <!-- Elegant Rooms -->
+    <a href="rooms.html" class="card card--link">
+        <div class="card__icon">
+            <i class="fa-solid fa-bed"></i>
+        </div>
+        <h3 class="card__title">Elegant Rooms</h3>
+        <p class="card__text">
+            Spacious rooms with plush bedding, modern decor and serene views of the gardens and forest edge.
+        </p>
+    </a>
+
+    <!-- Dining & Lounge -->
+    <a href="dining.html" class="card card--link">
+        <div class="card__icon">
+            <i class="fa-solid fa-utensils"></i>
+        </div>
+        <h3 class="card__title">Dining &amp; Lounge</h3>
+        <p class="card__text">
+            Savor local and international cuisine from our on-site restaurants, plus a stylish lounge bar.
+        </p>
+    </a>
+
+    <!-- Events & Conferences -->
+    <a href="events.html" class="card card--link">
+        <div class="card__icon">
+            <i class="fa-solid fa-people-roof"></i>
+        </div>
+        <h3 class="card__title">Events &amp; Conferences</h3>
+        <p class="card__text">
+            Fully equipped conference rooms and outdoor spaces perfect for retreats, weddings and celebrations.
+        </p>
+    </a>
+
+    <!-- Family Activities -->
+    <a href="family.html" class="card card--link">
+        <div class="card__icon">
+            <i class="fa-solid fa-child-reaching"></i>
+        </div>
+        <h3 class="card__title">Family Activities</h3>
+        <p class="card__text">
+            Extensive gardens, kids’ zones and curated activities for both children and adults.
+        </p>
+    </a>
+</div>
+
+    <!-- ============ GALLERY TEASER ============ -->
+    <section class="section section--light" id="gallery">
+        <div class="container gallery">
+            <div class="gallery__text">
+                <h2 class="section__title">A Glimpse of Your Next Getaway</h2>
+                <p class="section__subtitle">
+                    Swap the city noise for rustling trees, sunsets by the pool and starry nights.
+                </p>
+                <p>
+                    Browse our gallery to experience the ambience before you even arrive. From poolside views to
+                    candle-lit dinners, every corner of the resort is designed to help you unwind.
+                </p>
+                <a href="#" class="btn btn--outline">View Full Gallery</a>
+            </div>
+
+            <div class="gallery__grid">
+                <!-- Replace these src paths with your own images -->
+                <div class="gallery__item"><img src="images/hotelroom.jpg" alt="Hotel room" /></div>
+                <div class="gallery__item"><img src="images/restaurant.jpg" alt="Restaurant" /></div>
+                <div class="gallery__item"><img src="images/spa.jpg" alt="Spa" /></div>
+                <div class="gallery__item"><img src="images/garden.jpg" alt="Garden" /></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT / CTA ============ -->
+    <section class="section section--accent" id="contact">
+        <div class="container contact">
+            <div class="contact__text">
+                <h2 class="section__title section__title--light">Ready to Plan Your Stay?</h2>
+                <p class="section__subtitle section__subtitle--light">
+                    Tell us your preferred dates and we’ll help you create a stay that fits your style.
+                </p>
+            </div>
+
+            <form class="contact__form">
+                <div class="form__group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Jane Doe" required />
+                </div>
+                <div class="form__group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required />
+                </div>
+                <div class="form__row">
+                    <div class="form__group">
+                        <label for="checkin">Check-in</label>
+                        <input type="date" id="checkin" required />
+                    </div>
+                    <div class="form__group">
+                        <label for="checkout">Check-out</label>
+                        <input type="date" id="checkout" required />
+                    </div>
+                </div>
+                <div class="form__row">
+                    <div class="form__group">
+                        <label for="guests">Guests</label>
+                        <select id="guests">
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <label for="room">Room Type</label>
+                        <select id="room">
+                            <option>Standard Room</option>
+                            <option>Deluxe Room</option>
+                            <option>Suite</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Booking Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <span class="logo__mark logo__mark--small">LT</span>
+                <span>Lone Travels · Lone Resort &amp; Spa</span>
+            </div>
+            <div class="footer__info">
+                <span>&copy; <span id="year"></span> All rights reserved.</span>
+                <span>Nyeri – Nanyuki Junction, Kenya</span>
+            </div>
+            <div class="footer__socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============ SMALL JS FOR INTERACTIVITY ============ -->
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav__toggle');
+        const navList = document.querySelector('.nav__list');
+
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('nav__toggle--open');
+            navList.classList.toggle('nav__list--open');
+        });
+
+        // Smooth scroll (for older browsers)
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId.length > 1) {
+                    e.preventDefault();
+                    document.querySelector(targetId).scrollIntoView({ behavior: 'smooth' });
+                    navToggle.classList.remove('nav__toggle--open');
+                    navList.classList.remove('nav__list--open');
+                }
+            });
+        });
+
+        // Dynamic year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
