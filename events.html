@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events & Celebrations | Lone Resort & Spa</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">LT</span>
+                <div class="logo__text">
+                    <span class="logo__title">Lone Travels</span>
+                    <span class="logo__subtitle">Lone Resort &amp; Spa</span>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html#hero" class="nav__link">Home</a></li>
+                    <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                    <li><a href="dining.html" class="nav__link">Dining</a></li>
+                    <li><a href="activities.html" class="nav__link">Activities</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                    <li><a href="events.html" class="nav__link nav__link--btn">Events</a></li>
+                    <li><a href="reviews.html" class="nav__link">Reviews</a></li>
+                </ul>
+
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="events-hero">
+        <div class="events-hero__overlay"></div>
+        <div class="container events-hero__content">
+            <p class="events-hero__eyebrow">
+                <i class="fa-solid fa-champagne-glasses"></i> Events &amp; Occasions
+            </p>
+            <h1 class="events-hero__title">Host Unforgettable Events at Lone Resort &amp; Spa</h1>
+            <p class="events-hero__subtitle">
+                From intimate garden weddings to large corporate conferences, our dedicated events team transforms every moment into a signature experience.
+            </p>
+            <div class="events-hero__cta">
+                <a href="#event-packages" class="btn btn--primary">Book an Event</a>
+                <a href="index.html#contact" class="btn btn--ghost">Check Availability</a>
+            </div>
+
+            <div class="events-hero__stats">
+                <div class="events-stat">
+                    <span class="events-stat__number" data-count="5">0</span>
+                    <span class="events-stat__label">Distinct venues</span>
+                </div>
+                <div class="events-stat">
+                    <span class="events-stat__number" data-count="300">0</span>
+                    <span class="events-stat__label">Max guest capacity</span>
+                </div>
+                <div class="events-stat">
+                    <span class="events-stat__number" data-count="120+">0</span>
+                    <span class="events-stat__label">Events hosted yearly</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="events-hero__scroll">
+            <span>Scroll to explore</span>
+            <i class="fa-solid fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== EVENT TYPES ===== -->
+    <section class="section" id="event-types">
+        <div class="container">
+            <div class="events-types-header reveal-on-scroll">
+                <h2 class="section__title">Events We Host</h2>
+                <p class="section__subtitle">
+                    Whether you’re planning a romantic ceremony, a high-level board meeting or a vibrant birthday celebration,
+                    we curate each event with care and precision.
+                </p>
+            </div>
+
+            <div class="events-types-grid">
+                <!-- Weddings -->
+                <article class="event-type-card reveal-on-scroll">
+                    <div class="event-type-card__image">
+                        <img src="images/event-wedding.jpg" alt="Wedding setup">
+                        <span class="event-type-card__icon"><i class="fa-solid fa-ring"></i></span>
+                    </div>
+                    <div class="event-type-card__body">
+                        <h3>Weddings</h3>
+                        <p>
+                            Exchange vows in our gardens, ballroom or poolside deck with tailored décor, curated menus and seamless coordination.
+                        </p>
+                        <ul>
+                            <li>Ballroom capacity up to 200 guests</li>
+                            <li>Custom décor &amp; floral design support</li>
+                            <li>In-house catering &amp; cake options</li>
+                            <li>Complimentary bridal suite package*</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Corporate Events -->
+                <article class="event-type-card reveal-on-scroll">
+                    <div class="event-type-card__image">
+                        <img src="images/event-corporate.jpg" alt="Corporate meeting">
+                        <span class="event-type-card__icon"><i class="fa-solid fa-briefcase"></i></span>
+                    </div>
+                    <div class="event-type-card__body">
+                        <h3>Corporate Events</h3>
+                        <p>
+                            Professional spaces for strategy sessions, product launches and team-building retreats in a focused, relaxed environment.
+                        </p>
+                        <ul>
+                            <li>Conference &amp; meeting rooms</li>
+                            <li>High-speed WiFi, projectors &amp; sound systems</li>
+                            <li>Day delegate packages &amp; coffee breaks</li>
+                            <li>Team-building activities within the resort</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Private Celebrations -->
+                <article class="event-type-card reveal-on-scroll">
+                    <div class="event-type-card__image">
+                        <img src="images/event-private.jpg" alt="Celebration dinner">
+                        <span class="event-type-card__icon"><i class="fa-solid fa-martini-glass-citrus"></i></span>
+                    </div>
+                    <div class="event-type-card__body">
+                        <h3>Private Celebrations</h3>
+                        <p>
+                            Make birthdays, anniversaries and graduation parties truly personal with bespoke menus, music and décor.
+                        </p>
+                        <ul>
+                            <li>Birthdays &amp; milestone celebrations</li>
+                            <li>Graduation &amp; cocktail dinners</li>
+                            <li>Customised themes &amp; entertainment</li>
+                            <li>Flexible indoor &amp; outdoor spaces</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Outdoor Events -->
+                <article class="event-type-card reveal-on-scroll">
+                    <div class="event-type-card__image">
+                        <img src="images/event-outdoor.jpg" alt="Outdoor garden event">
+                        <span class="event-type-card__icon"><i class="fa-solid fa-mountain-sun"></i></span>
+                    </div>
+                    <div class="event-type-card__body">
+                        <h3>Outdoor Events</h3>
+                        <p>
+                            Garden weddings, poolside parties and starlit rooftop dinners framed by the beauty of the Mt Kenya region.
+                        </p>
+                        <ul>
+                            <li>Garden ceremonies &amp; receptions</li>
+                            <li>Poolside BBQs &amp; sundowner events</li>
+                            <li>Rooftop cocktail nights*</li>
+                            <li>Weather-ready tent &amp; lighting options</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EVENT VENUES / SPACES ===== -->
+    <section class="section section--light" id="event-venues">
+        <div class="container">
+            <div class="events-venues-header reveal-on-scroll">
+                <h2 class="section__title">Our Event Spaces</h2>
+                <p class="section__subtitle">
+                    Choose from versatile venues designed to host everything from intimate gatherings to grand celebrations.
+                </p>
+            </div>
+
+            <div class="venues-grid">
+                <!-- Venue 1 -->
+                <article class="venue-card reveal-on-scroll">
+                    <div class="venue-card__image">
+                        <img src="images/venue-ballroom.jpg" alt="Mt Kenya Ballroom">
+                        <span class="venue-chip">Indoor</span>
+                    </div>
+                    <div class="venue-card__body">
+                        <h3>Mt Kenya Ballroom</h3>
+                        <p>
+                            Elegant ballroom with high ceilings and flexible layouts, ideal for weddings, conferences and gala dinners.
+                        </p>
+                        <div class="venue-meta">
+                            <span><i class="fa-solid fa-users"></i> Up to 200 guests</span>
+                            <span><i class="fa-solid fa-maximize"></i> 280 sqm</span>
+                        </div>
+                        <div class="venue-actions">
+                            <button class="btn btn--ghost">View Gallery</button>
+                            <a href="index.html#contact" class="btn btn--primary">Enquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Venue 2 -->
+                <article class="venue-card reveal-on-scroll">
+                    <div class="venue-card__image">
+                        <img src="images/venue-garden.jpg" alt="Forest Edge Gardens">
+                        <span class="venue-chip venue-chip--outdoor">Outdoor</span>
+                    </div>
+                    <div class="venue-card__body">
+                        <h3>Forest Edge Gardens</h3>
+                        <p>
+                            Lush gardens by the mini-forest edge, perfect for romantic ceremonies and daytime celebrations.
+                        </p>
+                        <div class="venue-meta">
+                            <span><i class="fa-solid fa-users"></i> Up to 150 guests</span>
+                            <span><i class="fa-solid fa-maximize"></i> 220 sqm</span>
+                        </div>
+                        <div class="venue-actions">
+                            <button class="btn btn--ghost">View Gallery</button>
+                            <a href="index.html#contact" class="btn btn--primary">Enquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Venue 3 -->
+                <article class="venue-card reveal-on-scroll">
+                    <div class="venue-card__image">
+                        <img src="images/venue-rooftop.jpg" alt="Rooftop Terrace">
+                        <span class="venue-chip venue-chip--outdoor">Outdoor</span>
+                    </div>
+                    <div class="venue-card__body">
+                        <h3>Rooftop Terrace</h3>
+                        <p>
+                            Elevated open-air terrace with panoramic views, ideal for sundowners, cocktail parties and intimate dinners.
+                        </p>
+                        <div class="venue-meta">
+                            <span><i class="fa-solid fa-users"></i> Up to 80 guests</span>
+                            <span><i class="fa-solid fa-maximize"></i> 120 sqm</span>
+                        </div>
+                        <div class="venue-actions">
+                            <button class="btn btn--ghost">View Gallery</button>
+                            <a href="index.html#contact" class="btn btn--primary">Enquire Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Venue 4 -->
+                <article class="venue-card reveal-on-scroll">
+                    <div class="venue-card__image">
+                        <img src="images/venue-boardroom.jpg" alt="Executive Boardroom">
+                        <span class="venue-chip">Indoor</span>
+                    </div>
+                    <div class="venue-card__body">
+                        <h3>Executive Boardroom</h3>
+                        <p>
+                            Intimate space for high-level meetings with ergonomic seating, large display screens and privacy.
+                        </p>
+                        <div class="venue-meta">
+                            <span><i class="fa-solid fa-users"></i> Up to 16 guests</span>
+                            <span><i class="fa-solid fa-maximize"></i> 45 sqm</span>
+                        </div>
+                        <div class="venue-actions">
+                            <button class="btn btn--ghost">View Gallery</button>
+                            <a href="index.html#contact" class="btn btn--primary">Enquire Now</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PACKAGES & PRICING ===== -->
+    <section class="section" id="event-packages">
+        <div class="container">
+            <div class="packages-header reveal-on-scroll">
+                <h2 class="section__title">Packages &amp; Pricing</h2>
+                <p class="section__subtitle">
+                    We tailor every event to your needs. Choose from our curated packages or request a fully custom proposal.
+                </p>
+            </div>
+
+            <div class="packages-grid">
+                <!-- Silver -->
+                <article class="package-card reveal-on-scroll">
+                    <div class="package-card__badge">Most Affordable</div>
+                    <h3>Silver Package</h3>
+                    <p class="package-card__tagline">Perfect for intimate celebrations and small corporate events.</p>
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Venue hire (half-day)</li>
+                        <li><i class="fa-solid fa-check"></i> Basic décor &amp; seating layout</li>
+                        <li><i class="fa-solid fa-check"></i> In-house sound system</li>
+                        <li><i class="fa-solid fa-check"></i> Standard catering options</li>
+                        <li><i class="fa-solid fa-check"></i> On-site event supervisor</li>
+                    </ul>
+                    <p class="package-note">Custom pricing based on guest count &amp; date.</p>
+                    <a href="index.html#contact" class="btn btn--ghost btn--full">Request Silver Quote</a>
+                </article>
+
+                <!-- Gold -->
+                <article class="package-card package-card--highlight reveal-on-scroll">
+                    <div class="package-card__badge package-card__badge--highlight">Most Popular</div>
+                    <h3>Gold Package</h3>
+                    <p class="package-card__tagline">Our guests’ favourite for weddings and full-day conferences.</p>
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Venue hire (full-day)</li>
+                        <li><i class="fa-solid fa-check"></i> Enhanced décor &amp; floral styling</li>
+                        <li><i class="fa-solid fa-check"></i> Premium sound system &amp; microphones</li>
+                        <li><i class="fa-solid fa-check"></i> Full-course catering &amp; refreshments</li>
+                        <li><i class="fa-solid fa-check"></i> Dedicated event coordinator</li>
+                        <li><i class="fa-solid fa-check"></i> Basic photography support*</li>
+                    </ul>
+                    <p class="package-note">Best balance of value &amp; experience.</p>
+                    <a href="index.html#contact" class="btn btn--primary btn--full">Request Gold Proposal</a>
+                </article>
+
+                <!-- Platinum -->
+                <article class="package-card reveal-on-scroll">
+                    <div class="package-card__badge">Premium Experience</div>
+                    <h3>Platinum Package</h3>
+                    <p class="package-card__tagline">Designed for once-in-a-lifetime moments and VIP events.</p>
+                    <ul class="package-list">
+                        <li><i class="fa-solid fa-check"></i> Exclusive venue access*</li>
+                        <li><i class="fa-solid fa-check"></i> Signature décor concept &amp; styling</li>
+                        <li><i class="fa-solid fa-check"></i> Custom gourmet menu with tastings</li>
+                        <li><i class="fa-solid fa-check"></i> Full AV &amp; lighting production</li>
+                        <li><i class="fa-solid fa-check"></i> Dedicated planning team</li>
+                        <li><i class="fa-solid fa-check"></i> VIP check-in &amp; room block options</li>
+                    </ul>
+                    <p class="package-note">Fully custom quotes by consultation.</p>
+                    <a href="index.html#contact" class="btn btn--ghost btn--full">Schedule a Call</a>
+                </article>
+            </div>
+
+            <p class="packages-footnote reveal-on-scroll">
+                *Some services may be provided through trusted partners. Share your vision and we’ll build a custom package around it.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--accent">
+        <div class="container rooms-cta reveal-on-scroll">
+            <h2 class="section__title section__title--light">Let’s Start Planning</h2>
+            <p class="section__subtitle section__subtitle--light">
+                Tell us about your date, guest count and type of event, and our events team will respond with ideas and availability.
+            </p>
+            <a href="index.html#contact" class="btn btn--primary">Enquire via Contact Form</a>
+        </div>
+    </section>
+
+    <!-- ============ GLOBAL FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <div class="footer__brand">
+                        <span class="logo__mark logo__mark--small">LT</span>
+                        <div>
+                            <span class="footer__brand-name">Lone Travels</span>
+                            <span class="footer__brand-sub">Lone Resort &amp; Spa</span>
+                        </div>
+                    </div>
+                    <p class="footer__description">
+                        A luxury escape at the Nyeri–Nanyuki junction offering premium rooms,
+                        adventure activities, fine dining and unforgettable experiences.
+                    </p>
+                    <div class="footer__socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__heading">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms</a></li>
+                        <li><a href="dining.html">Dining</a></li>
+                        <li><a href="activities.html">Activities</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__heading">Experiences</h4>
+                    <ul class="footer__links">
+                        <li><a href="activities.html">Water Park</a></li>
+                        <li><a href="activities.html">Quad Biking</a></li>
+                        <li><a href="activities.html">Paintball</a></li>
+                        <li><a href="activities.html">Go-Kart Track</a></li>
+                        <li><a href="dining.html">Fine Dining</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h4 class="footer__heading">Contact Us</h4>
+                    <a href="tel:+254700000000" class="footer__contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        +254 700 000 000
+                    </a>
+                    <a href="mailto:stay@lonetravels.co.ke" class="footer__contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        stay@lonetravels.co.ke
+                    </a>
+                    <div class="footer__contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Nyeri – Nanyuki Junction, Kenya
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__divider"></div>
+
+            <div class="footer__bottom">
+                <span>&copy; <span id="year"></span> Lone Travels · All rights reserved.</span>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JS: nav, counters, scroll reveal ===== -->
+    <script>
+        // Mobile nav
+        const navToggle = document.querySelector('.nav__toggle');
+        const navList = document.querySelector('.nav__list');
+        if (navToggle && navList) {
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('nav__toggle--open');
+                navList.classList.toggle('nav__list--open');
+            });
+        }
+
+        // Footer year
+        const yearEl = document.getElementById('year');
+        if (yearEl) {
+            yearEl.textContent = new Date().getFullYear();
+        }
+
+        // Animated stats in hero
+        function animateStat(el) {
+            const targetAttr = el.getAttribute('data-count');
+            if (!targetAttr) return;
+
+            // handle formats like "120+"
+            const numericTarget = parseInt(targetAttr);
+            const suffix = targetAttr.replace(numericTarget, '');
+
+            let start = 0;
+            const duration = 1800;
+            const startTime = performance.now();
+
+            function frame(now) {
+                const progress = Math.min((now - startTime) / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const value = Math.round(start + (numericTarget - start) * eased);
+                el.textContent = value.toLocaleString() + suffix;
+                if (progress < 1) requestAnimationFrame(frame);
+            }
+            requestAnimationFrame(frame);
+        }
+
+        document.querySelectorAll('.events-stat__number').forEach(animateStat);
+
+        // Scroll reveal
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.18 }
+        );
+
+        document
+            .querySelectorAll('.reveal-on-scroll, .event-type-card, .venue-card, .package-card')
+            .forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

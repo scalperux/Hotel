@@ -30,9 +30,12 @@
                 <ul class="nav__list">
                     <li><a href="#hero" class="nav__link">Home</a></li>
                     <li><a href="#about" class="nav__link">About</a></li>
-                    <li><a href="#highlights" class="nav__link">Highlights</a></li>
+                    <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                    <li><a href="dining.html" class="nav__link">Dining</a></li>
+                      <li><a href="events.html" class="nav__link">Events</a></li>
+                    <li><a href="reviews.html" class="nav__link">Reviews</a></li>
                     <li><a href="#gallery" class="nav__link">Gallery</a></li>
-                     <li><a href="#activities" class="nav__link">Activities</a></li>
+                     <li><a href="activities.html" class="nav__link">Activities</a></li>
                     <li><a href="#contact" class="nav__link nav__link--btn">Contact</a></li>
                 </ul>
 
@@ -149,7 +152,7 @@
     </a>
 
     <!-- Family Activities -->
-    <a href="family.html" class="card card--link">
+    <a href="activities.html" class="card card--link">
         <div class="card__icon">
             <i class="fa-solid fa-child-reaching"></i>
         </div>
@@ -172,7 +175,7 @@
                     Browse our gallery to experience the ambience before you even arrive. From poolside views to
                     candle-lit dinners, every corner of the resort is designed to help you unwind.
                 </p>
-                <a href="#" class="btn btn--outline">View Full Gallery</a>
+                <a href="gallery.html" class="btn btn--outline">View Full Gallery</a>
             </div>
 
             <div class="gallery__grid">
@@ -185,38 +188,44 @@
         </div>
     </section>
 
-    <!-- ============ CONTACT / CTA ============ -->
-    <section class="section section--accent" id="contact">
-        <div class="container contact">
-            <div class="contact__text">
-                <h2 class="section__title section__title--light">Ready to Plan Your Stay?</h2>
-                <p class="section__subtitle section__subtitle--light">
-                    Tell us your preferred dates and we’ll help you create a stay that fits your style.
-                </p>
+   <!-- ============ CONTACT / CTA ============ -->
+<section class="section section--accent" id="contact">
+    <div class="container contact">
+        <div class="contact__text">
+            <h2 class="section__title section__title--light">Ready to Plan Your Stay?</h2>
+            <p class="section__subtitle section__subtitle--light">
+                Tell us your preferred dates and we'll help you create a stay that fits your style.
+            </p>
+        </div>
+
+        <form class="contact__form">
+            <div class="form__header">
+                <span class="form__header-title">Booking Request</span>
+                <span class="form__header-badge"><i class="fa-solid fa-shield-halved"></i> Secure</span>
             </div>
 
-            <form class="contact__form">
+            <div class="form__group">
+                <label for="name"><i class="fa-solid fa-user"></i> Full Name</label>
+                <input type="text" id="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form__group">
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="email" placeholder="you@example.com" required />
+            </div>
+            <div class="form__row">
                 <div class="form__group">
-                    <label for="name">Full Name</label>
-                    <input type="text" id="name" placeholder="Jane Doe" required />
+                    <label for="checkin"><i class="fa-solid fa-calendar-check"></i> Check-in</label>
+                    <input type="date" id="checkin" required />
                 </div>
                 <div class="form__group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" placeholder="you@example.com" required />
+                    <label for="checkout"><i class="fa-solid fa-calendar-xmark"></i> Check-out</label>
+                    <input type="date" id="checkout" required />
                 </div>
-                <div class="form__row">
-                    <div class="form__group">
-                        <label for="checkin">Check-in</label>
-                        <input type="date" id="checkin" required />
-                    </div>
-                    <div class="form__group">
-                        <label for="checkout">Check-out</label>
-                        <input type="date" id="checkout" required />
-                    </div>
-                </div>
-                <div class="form__row">
-                    <div class="form__group">
-                        <label for="guests">Guests</label>
+            </div>
+            <div class="form__row">
+                <div class="form__group">
+                    <label for="guests"><i class="fa-solid fa-users"></i> Guests</label>
+                    <div class="select-wrap">
                         <select id="guests">
                             <option>1 Guest</option>
                             <option>2 Guests</option>
@@ -224,8 +233,10 @@
                             <option>4+ Guests</option>
                         </select>
                     </div>
-                    <div class="form__group">
-                        <label for="room">Room Type</label>
+                </div>
+                <div class="form__group">
+                    <label for="room"><i class="fa-solid fa-bed"></i> Room Type</label>
+                    <div class="select-wrap">
                         <select id="room">
                             <option>Standard Room</option>
                             <option>Deluxe Room</option>
@@ -233,34 +244,112 @@
                         </select>
                     </div>
                 </div>
+            </div>
 
-                <button type="submit" class="btn btn--primary btn--full">
-                    <i class="fa-solid fa-paper-plane"></i>
-                    Submit Booking Request
-                </button>
-            </form>
+            <button type="submit" class="btn btn--primary btn--full">
+                <i class="fa-solid fa-paper-plane"></i>
+                Submit Booking Request
+            </button>
+        </form>
+    </div>
+</section>
+
+   <!-- ============ GLOBAL FOOTER ============ -->
+<footer class="footer">
+    <div class="container">
+
+        <!-- TOP SECTION -->
+        <div class="footer__grid">
+
+            <!-- Brand -->
+            <div class="footer__col">
+                <div class="footer__brand">
+                    <span class="logo__mark logo__mark--small">LT</span>
+                    <div>
+                        <span class="footer__brand-name">Lone Travels</span>
+                        <span class="footer__brand-sub">Lone Resort & Spa</span>
+                    </div>
+                </div>
+
+                <p class="footer__description">
+                    A luxury escape at the Nyeri–Nanyuki junction offering premium rooms,
+                    adventure activities, fine dining and unforgettable experiences.
+                </p>
+
+                <div class="footer__socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                </ul>
+            </div>
+
+            <!-- Experiences -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Experiences</h4>
+                <ul class="footer__links">
+                    <li><a href="activities.html">Water Park</a></li>
+                    <li><a href="activities.html">Quad Biking</a></li>
+                    <li><a href="activities.html">Paintball</a></li>
+                    <li><a href="activities.html">Go-Kart</a></li>
+                    <li><a href="dining.html">Fine Dining</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Contact Us</h4>
+
+                <a href="tel:+254700000000" class="footer__contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    +254 700 000 000
+                </a>
+
+                <a href="mailto:stay@lonetravels.co.ke" class="footer__contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    stay@lonetravels.co.ke
+                </a>
+
+                <div class="footer__contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Nyeri – Nanyuki Junction, Kenya
+                </div>
+            </div>
+
         </div>
-    </section>
 
-    <!-- ============ FOOTER ============ -->
-    <footer class="footer">
-        <div class="container footer__inner">
-            <div class="footer__brand">
-                <span class="logo__mark logo__mark--small">LT</span>
-                <span>Lone Travels · Lone Resort &amp; Spa</span>
-            </div>
-            <div class="footer__info">
-                <span>&copy; <span id="year"></span> All rights reserved.</span>
-                <span>Nyeri – Nanyuki Junction, Kenya</span>
-            </div>
-            <div class="footer__socials">
-                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        <!-- Divider -->
+        <div class="footer__divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer__bottom">
+            <span>&copy; <span id="year"></span> Lone Travels · All rights reserved.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sitemap</a>
             </div>
         </div>
-    </footer>
 
+    </div>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
     <!-- ============ SMALL JS FOR INTERACTIVITY ============ -->
     <script>
         // Mobile nav toggle
