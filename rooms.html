@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rooms & Suites | Lone Travels</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">LT</span>
+                <div class="logo__text">
+                    <span class="logo__title">Lone Travels</span>
+                    <span class="logo__subtitle">FK Resort &amp; Spa</span>
+                </div>
+            </div>
+
+      
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html#hero" class="nav__link">Home</a></li>
+                    <li><a href="index.html#about" class="nav__link">About</a></li>
+                    <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                      <li><a href="dining.html" class="nav__link">Dining</a></li>
+                        <li><a href="events.html" class="nav__link">Events</a></li>
+                    <li><a href="reviews.html" class="nav__link">Reviews</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                     <li><a href="activities.html" class="nav__link">Activities</a></li>
+                    <li><a href="index.html#contact" class="nav__link nav__link--btn">Contact</a></li>
+                </ul>
+
+                <!-- Mobile Menu Button -->
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== ROOMS HERO ===== -->
+    <section class="rooms-hero">
+        <div class="rooms-hero__overlay"></div>
+        <div class="container rooms-hero__content">
+            <h1 class="rooms-hero__title">Rooms &amp; Suites</h1>
+            <p class="rooms-hero__subtitle">
+                From cozy standard rooms to spacious suites, every stay is wrapped in comfort and style.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== BOOKING BAR (DATE PICKER) ===== -->
+    <section class="booking-bar">
+        <div class="container booking-bar__inner reveal-on-scroll">
+            <form class="booking-form">
+                <div class="booking-form__group">
+                    <label for="checkin_rooms">Check-in</label>
+                    <input type="date" id="checkin_rooms" required />
+                </div>
+                <div class="booking-form__group">
+                    <label for="checkout_rooms">Check-out</label>
+                    <input type="date" id="checkout_rooms" required />
+                </div>
+                <div class="booking-form__group">
+                    <label for="guests_rooms">Guests</label>
+                    <select id="guests_rooms">
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4+ Guests</option>
+                    </select>
+                </div>
+                <div class="booking-form__group">
+                    <label for="roomtype_rooms">Room Type</label>
+                    <select id="roomtype_rooms">
+                        <option value="any">Any</option>
+                        <option value="standard">Standard Room</option>
+                        <option value="deluxe">Deluxe Room</option>
+                        <option value="suite">Executive Suite</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn--primary booking-form__submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Check Availability
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== ROOMS LIST + FILTER ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="rooms-header reveal-on-scroll">
+                <h2 class="section__title">Choose Your Perfect Stay</h2>
+                <p class="section__subtitle">
+                    Filter by room type to explore the spaces that best match your visit.
+                </p>
+                <div class="room-filters">
+                    <button class="room-filter-btn is-active" data-filter="all">All</button>
+                    <button class="room-filter-btn" data-filter="standard">Standard</button>
+                    <button class="room-filter-btn" data-filter="deluxe">Deluxe</button>
+                    <button class="room-filter-btn" data-filter="suite">Suite</button>
+                </div>
+            </div>
+
+            <div class="room-grid">
+                <!-- === STANDARD ROOM === -->
+                <article class="room-card reveal-on-scroll" data-type="standard">
+                    <div class="room-card__badge">From Ksh 10,000 / night</div>
+
+                    <div class="room-slider" data-room="standard">
+                        <!-- Replace these images with your own -->
+                        <div class="room-slider__track">
+                            <img src="images/standard-1.jpg" alt="Standard room view 1" class="room-slide is-active">
+                            <img src="images/standard-2.jpg" alt="Standard room view 2" class="room-slide">
+                            <img src="images/standard-3.jpg" alt="Standard room view 3" class="room-slide">
+                        </div>
+                        <button class="room-slider__nav room-slider__nav--prev" aria-label="Previous photo">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="room-slider__nav room-slider__nav--next" aria-label="Next photo">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                        <div class="room-slider__dots">
+                            <button class="dot is-active"></button>
+                            <button class="dot"></button>
+                            <button class="dot"></button>
+                        </div>
+                    </div>
+
+                    <div class="room-card__content">
+                        <h3>Standard Room</h3>
+                        <p>Ideal for business travelers or short city escapes, with all the essentials done right.</p>
+                        <div class="room-card__details">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Up to 2 Guests</span>
+                            <span><i class="fa-solid fa-expand"></i> 28m²</span>
+                        </div>
+                        <button class="btn btn--ghost open-modal" data-room-name="Standard Room" data-room-price="Ksh 10,000 / night">
+                            View Details
+                        </button>
+                    </div>
+                </article>
+
+                <!-- === DELUXE ROOM === -->
+                <article class="room-card reveal-on-scroll" data-type="deluxe">
+                    <div class="room-card__badge">From Ksh 15,000 / night</div>
+
+                    <div class="room-slider" data-room="deluxe">
+                        <!-- Replace with your own images -->
+                        <div class="room-slider__track">
+                            <img src="images/deluxe-1.jpg" alt="Deluxe room view 1" class="room-slide is-active">
+                            <img src="images/deluxe-2.jpg" alt="Deluxe room view 2" class="room-slide">
+                            <img src="images/deluxe-3.jpg" alt="Deluxe room view 3" class="room-slide">
+                        </div>
+                        <button class="room-slider__nav room-slider__nav--prev" aria-label="Previous photo">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="room-slider__nav room-slider__nav--next" aria-label="Next photo">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                        <div class="room-slider__dots">
+                            <button class="dot is-active"></button>
+                            <button class="dot"></button>
+                            <button class="dot"></button>
+                        </div>
+                    </div>
+
+                    <div class="room-card__content">
+                        <h3>Deluxe Room</h3>
+                        <p>More space, a seating area and balcony views over the gardens or pool.</p>
+                        <div class="room-card__details">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed</span>
+                            <span><i class="fa-solid fa-user"></i> Up to 3 Guests</span>
+                            <span><i class="fa-solid fa-expand"></i> 35m²</span>
+                        </div>
+                        <button class="btn btn--ghost open-modal" data-room-name="Deluxe Room" data-room-price="Ksh 15,000 / night">
+                            View Details
+                        </button>
+                    </div>
+                </article>
+
+                <!-- === EXECUTIVE SUITE === -->
+                <article class="room-card reveal-on-scroll" data-type="suite">
+                    <div class="room-card__badge">From Ksh 20,000 / night</div>
+
+                    <div class="room-slider" data-room="suite">
+                        <!-- Replace with your own images -->
+                        <div class="room-slider__track">
+                            <img src="images/suite-1.jpg" alt="Suite view 1" class="room-slide is-active">
+                            <img src="images/suite-2.jpg" alt="Suite view 2" class="room-slide">
+                            <img src="images/suite-3.jpg" alt="Suite view 3" class="room-slide">
+                        </div>
+                        <button class="room-slider__nav room-slider__nav--prev" aria-label="Previous photo">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="room-slider__nav room-slider__nav--next" aria-label="Next photo">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                        <div class="room-slider__dots">
+                            <button class="dot is-active"></button>
+                            <button class="dot"></button>
+                            <button class="dot"></button>
+                        </div>
+                    </div>
+
+                    <div class="room-card__content">
+                        <h3>Executive Suite</h3>
+                        <p>A separate lounge, generous workspace and elevated finishes for longer, luxurious stays.</p>
+                        <div class="room-card__details">
+                            <span><i class="fa-solid fa-bed"></i> 1 King Bed + Lounge</span>
+                            <span><i class="fa-solid fa-user"></i> Up to 4 Guests</span>
+                            <span><i class="fa-solid fa-expand"></i> 55m²</span>
+                        </div>
+                        <button class="btn btn--ghost open-modal" data-room-name="Executive Suite" data-room-price="Ksh 20,000 / night">
+                            View Details
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== AMENITIES ===== -->
+    <section class="section section--light">
+        <div class="container">
+            <h2 class="section__title section__title--center reveal-on-scroll">Room Amenities</h2>
+            <p class="section__subtitle section__subtitle--center reveal-on-scroll">
+                Every room includes thoughtful touches to make your stay effortless.
+            </p>
+
+            <div class="amenities-grid">
+                <div class="reveal-on-scroll"><i class="fa-solid fa-wifi"></i> High-speed WiFi</div>
+                <div class="reveal-on-scroll"><i class="fa-solid fa-tv"></i> Smart TV &amp; streaming</div>
+                <div class="reveal-on-scroll"><i class="fa-solid fa-mug-hot"></i> Tea &amp; coffee station</div>
+                <div class="reveal-on-scroll"><i class="fa-solid fa-snowflake"></i> Air conditioning</div>
+                <div class="reveal-on-scroll"><i class="fa-solid fa-shower"></i> Rain shower / bathtub*</div>
+                <div class="reveal-on-scroll"><i class="fa-solid fa-lock"></i> In-room safe</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section section--accent">
+        <div class="container rooms-cta reveal-on-scroll">
+            <h2 class="section__title section__title--light">Ready to reserve your stay?</h2>
+            <p class="section__subtitle section__subtitle--light">
+                Share your dates and preferred room type and our team will confirm the best available rates.
+            </p>
+            <a href="index.html#contact" class="btn btn--primary">Send Booking Request</a>
+        </div>
+    </section>
+
+      <!-- ============ GLOBAL FOOTER ============ -->
+<footer class="footer">
+    <div class="container">
+
+        <!-- TOP SECTION -->
+        <div class="footer__grid">
+
+            <!-- Brand -->
+            <div class="footer__col">
+                <div class="footer__brand">
+                    <span class="logo__mark logo__mark--small">LT</span>
+                    <div>
+                        <span class="footer__brand-name">Lone Travels</span>
+                        <span class="footer__brand-sub">Lone Resort & Spa</span>
+                    </div>
+                </div>
+
+                <p class="footer__description">
+                    A luxury escape at the Nyeri–Nanyuki junction offering premium rooms,
+                    adventure activities, fine dining and unforgettable experiences.
+                </p>
+
+                <div class="footer__socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+               <!-- Quick Links -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="events.html">Events</a></li>
+                      <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                  
+                    
+                </ul>
+            </div>
+
+            <!-- Experiences -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Experiences</h4>
+                <ul class="footer__links">
+                    <li><a href="activities.html">Water Park</a></li>
+                    <li><a href="activities.html">Quad Biking</a></li>
+                    <li><a href="activities.html">Paintball</a></li>
+                    <li><a href="activities.html">Go-Kart</a></li>
+                    <li><a href="dining.html">Fine Dining</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Contact Us</h4>
+
+                <a href="tel:+254700000000" class="footer__contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    +254 700 000 000
+                </a>
+
+                <a href="mailto:stay@lonetravels.co.ke" class="footer__contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    stay@lonetravels.co.ke
+                </a>
+
+                <div class="footer__contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Nyeri – Nanyuki Junction, Kenya
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="footer__divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer__bottom">
+            <span>&copy; <span id="year"></span> Lone Travels · All rights reserved.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+    <!-- ===== FULLSCREEN IMAGE LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox">
+    <button class="lightbox__close" aria-label="Close gallery">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Previous image">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <img class="lightbox__image" src="" alt="" />
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Next image">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="lightbox__counter"></div>
+</div>
+
+    <!-- ===== JS: nav, slider, filters, booking dates, scroll effects ===== -->
+    <script>
+        // Mobile nav (matches index.html behavior)
+        const navToggle = document.querySelector('.nav__toggle');
+        const navList = document.querySelector('.nav__list');
+        if (navToggle && navList) {
+            navToggle.addEventListener('click', () => {
+                navToggle.classList.toggle('nav__toggle--open');
+                navList.classList.toggle('nav__list--open');
+            });
+        }
+
+        // Footer year
+        const yr = document.getElementById('year_rooms');
+        if (yr) yr.textContent = new Date().getFullYear();
+
+        // Booking date picker: min today & logical checkout
+        const checkin = document.getElementById('checkin_rooms');
+        const checkout = document.getElementById('checkout_rooms');
+        const todayISO = new Date().toISOString().split('T')[0];
+        if (checkin && checkout) {
+            checkin.min = todayISO;
+            checkout.min = todayISO;
+
+            checkin.addEventListener('change', () => {
+                if (!checkin.value) return;
+                const inDate = new Date(checkin.value);
+                const outDate = new Date(inDate);
+                outDate.setDate(outDate.getDate() + 1);
+
+                const outISO = outDate.toISOString().split('T')[0];
+                checkout.min = outISO;
+                if (!checkout.value || checkout.value <= checkin.value) {
+                    checkout.value = outISO;
+                }
+            });
+        }
+
+        // Room filter
+        const filterButtons = document.querySelectorAll('.room-filter-btn');
+        const roomCards = document.querySelectorAll('.room-card');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const filter = btn.dataset.filter;
+
+                filterButtons.forEach(b => b.classList.remove('is-active'));
+                btn.classList.add('is-active');
+
+                roomCards.forEach(card => {
+                    const type = card.dataset.type;
+                    if (filter === 'all' || filter === type) {
+                        card.classList.remove('is-hidden');
+                    } else {
+                        card.classList.add('is-hidden');
+                    }
+                });
+            });
+        });
+
+        // ----- Lightbox (fullscreen gallery) -----
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('.lightbox__image');
+const lightboxCounter = lightbox.querySelector('.lightbox__counter');
+const lightboxPrev = lightbox.querySelector('.lightbox__nav--prev');
+const lightboxNext = lightbox.querySelector('.lightbox__nav--next');
+const lightboxClose = lightbox.querySelector('.lightbox__close');
+
+let lbSlides = [];   // current list of slides (for one room)
+let lbIndex = 0;
+
+function updateLightbox() {
+    if (!lbSlides.length) return;
+    const slide = lbSlides[lbIndex];
+    lightboxImg.src = slide.src;
+    lightboxImg.alt = slide.alt || '';
+    lightboxCounter.textContent = `${lbIndex + 1} / ${lbSlides.length}`;
+}
+
+function openLightbox(slidesNodeList, startIndex) {
+    lbSlides = Array.from(slidesNodeList);
+    lbIndex = startIndex;
+    updateLightbox();
+    lightbox.classList.add('lightbox--open');
+    document.body.style.overflow = 'hidden';   // prevent background scroll
+}
+
+function closeLightbox() {
+    lightbox.classList.remove('lightbox--open');
+    document.body.style.overflow = '';
+}
+
+if (lightboxPrev && lightboxNext && lightboxClose) {
+    lightboxPrev.addEventListener('click', () => {
+        if (!lbSlides.length) return;
+        lbIndex = (lbIndex - 1 + lbSlides.length) % lbSlides.length;
+        updateLightbox();
+    });
+
+    lightboxNext.addEventListener('click', () => {
+        if (!lbSlides.length) return;
+        lbIndex = (lbIndex + 1) % lbSlides.length;
+        updateLightbox();
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+
+    // click outside image closes
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            closeLightbox();
+        }
+    });
+
+    // ESC key closes
+    window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && lightbox.classList.contains('lightbox--open')) {
+            closeLightbox();
+        }
+    });
+}
+
+
+        // Image sliders
+        document.querySelectorAll('.room-slider').forEach(slider => {
+            const slides = slider.querySelectorAll('.room-slide');
+            const dots = slider.querySelectorAll('.dot');
+            const prevBtn = slider.querySelector('.room-slider__nav--prev');
+            const nextBtn = slider.querySelector('.room-slider__nav--next');
+            let currentIndex = 0;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle('is-active', i === index);
+                });
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('is-active', i === index);
+                });
+                currentIndex = index;
+            }
+
+            if (prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', () => {
+                    const newIndex = (currentIndex - 1 + slides.length) % slides.length;
+                    showSlide(newIndex);
+                });
+
+                nextBtn.addEventListener('click', () => {
+                    const newIndex = (currentIndex + 1) % slides.length;
+                    showSlide(newIndex);
+                });
+            }
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => showSlide(index));
+            });
+        });
+
+        // Scroll reveal animations
+        const observer = new IntersectionObserver(
+            entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.2 }
+        );
+
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // Room details modal
+        const modal = document.createElement('div');
+        modal.className = 'modal';
+        modal.innerHTML = `
+            <div class="modal-content">
+                <button class="close-modal" aria-label="Close details">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <h3 class="modal-title"></h3>
+                <p class="modal-price"></p>
+                <p class="modal-body">
+                    Enjoy soft bedding, a spacious work area, fast WiFi and a private bathroom. 
+                    All rooms include complimentary bottled water, tea & coffee, daily housekeeping 
+                    and access to the pool, spa* and fitness facilities.
+                </p>
+                <a href="index.html#contact" class="btn btn--primary btn--full" style="margin-top:1rem;">
+                    Request this Room
+                </a>
+            </div>
+        `;
+        document.body.appendChild(modal);
+
+        const modalTitle = modal.querySelector('.modal-title');
+        const modalPrice = modal.querySelector('.modal-price');
+        const closeModalBtn = modal.querySelector('.close-modal');
+
+        document.querySelectorAll('.open-modal').forEach(btn => {
+            btn.addEventListener('click', () => {
+                modalTitle.textContent = btn.dataset.roomName || 'Room Details';
+                modalPrice.textContent = btn.dataset.roomPrice ? `From ${btn.dataset.roomPrice}` : '';
+                modal.classList.add('show-modal');
+            });
+        });
+
+        closeModalBtn.addEventListener('click', () => modal.classList.remove('show-modal'));
+        modal.addEventListener('click', e => {
+            if (e.target === modal) modal.classList.remove('show-modal');
+        });
+    </script>
+</body>
+</html>

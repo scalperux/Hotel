@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Lone Travels</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="gallery.css" />
+</head>
+<body class="gallery-page">
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__mark">LT</span>
+                <div class="logo__text">
+                    <span class="logo__title">Lone Travels</span>
+                    <span class="logo__subtitle">FK Resort &amp; Spa</span>
+                </div>
+            </div>
+        
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html#hero" class="nav__link">Home</a></li>
+                    <li><a href="index.html#about" class="nav__link">About</a></li>
+                    <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                      <li><a href="dining.html" class="nav__link">Dining</a></li>
+                        <li><a href="events.html" class="nav__link">Events</a></li>
+                    <li><a href="reviews.html" class="nav__link">Reviews</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                     <li><a href="activities.html" class="nav__link">Activities</a></li>
+                    <li><a href="index.html#contact" class="nav__link nav__link--btn">Contact</a></li>
+                </ul>
+
+                <!-- Mobile Menu Button -->
+                <button class="nav__toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- GALLERY HERO -->
+    <section class="gallery-hero">
+        <div class="gallery-hero__bg"></div>
+        <div class="gallery-hero__overlay"></div>
+        <div class="gallery-hero__particles" id="particles"></div>
+        <div class="container gallery-hero__content">
+            <div class="gallery-hero__eyebrow">
+                <span class="gallery-hero__line"></span>
+                <span>Visual Journey</span>
+                <span class="gallery-hero__line"></span>
+            </div>
+            <h1 class="gallery-hero__title">
+                <span class="gallery-hero__title-line">Resort</span>
+                <span class="gallery-hero__title-line gallery-hero__title-line--accent">Gallery</span>
+            </h1>
+            <p class="gallery-hero__subtitle">
+                A visual tour of FK Resort &amp; Spa — from tranquil rooms to glowing sunsets and vibrant dining moments.
+            </p>
+            <div class="gallery-hero__tags">
+                <span class="gallery-hero__tag">
+                    <i class="fa-solid fa-camera-retro"></i>
+                    <span>20 curated photos</span>
+                </span>
+                <span class="gallery-hero__tag">
+                    <i class="fa-solid fa-mountain-sun"></i>
+                    <span>Nature &amp; views</span>
+                </span>
+                <span class="gallery-hero__tag">
+                    <i class="fa-solid fa-spa"></i>
+                    <span>Rooms · Spa · Dining</span>
+                </span>
+            </div>
+            <div class="gallery-hero__scroll-hint">
+                <span>Scroll to explore</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <div class="gallery-filters reveal-on-scroll">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn filter-btn--active" data-filter="all">All Photos</button>
+                <button class="filter-btn" data-filter="rooms">Rooms</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="dining">Dining</button>
+                <button class="filter-btn" data-filter="spa">Spa</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY GRID -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="gallery-header reveal-on-scroll">
+                <h2 class="section__title">Moments Around the Resort</h2>
+                <p class="section__subtitle">Click any photo to view it in full-screen and browse through the entire collection.</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+
+                <figure class="gallery-item gallery-item--big reveal-on-scroll" data-index="0" data-category="nature" data-caption="Resort panoramic view">
+                    <img src="images/photo1.webp" alt="Resort panoramic view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Pool View</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--tall reveal-on-scroll" data-index="1" data-category="rooms" data-caption="Satisfied clients">
+                    <img src="images/photo2.webp" alt="Satisfied clients" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Satisfied clients</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="2" data-category="dining" data-caption="Satisfied clients">
+                    <img src="images/photo3.webp" alt="Satisfied clients" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Satisfied clients</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--wide reveal-on-scroll" data-index="3" data-category="nature" data-caption="Satisfied clients">
+                    <img src="images/photo4.webp" alt="Satisfied clients" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Satisfied clients</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="4" data-category="spa" data-caption="Serenity view">
+                    <img src="images/photo5.webp" alt="Serenity view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Serenity view</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--tall reveal-on-scroll" data-index="5" data-category="rooms" data-caption="Spa">
+                    <img src="images/photo6.webp" alt="Spa" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Spa</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="6" data-category="dining" data-caption="Massage">
+                    <img src="images/photo7.webp" alt="Massage" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Massage</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--wide reveal-on-scroll" data-index="7" data-category="nature" data-caption="Fine Dining">
+                    <img src="images/photo8.webp" alt="Fine Dining" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Fine Dining</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="8" data-category="spa" data-caption="Restaurant">
+                    <img src="images/photo9.webp" alt="Restaurant" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Restaurant</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="9" data-category="rooms" data-caption="Parking Lot">
+                    <img src="images/photo10.webp" alt="Parking Lot" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Parking Lot</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--big reveal-on-scroll" data-index="10" data-category="nature" data-caption="Conference Room">
+                    <img src="images/photo11.webp" alt="Conference view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Conference Room</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="11" data-category="dining" data-caption="Conference Room">
+                    <img src="images/photo12.webp" alt="Conference" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Conference Rooms</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--tall reveal-on-scroll" data-index="12" data-category="rooms" data-caption="Gym">
+                    <img src="images/photo13.webp" alt="Gym view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Gym</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="13" data-category="nature" data-caption="Gym setup">
+                    <img src="images/photo14.webp" alt="Gym" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Gym setup</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--wide reveal-on-scroll" data-index="14" data-category="spa" data-caption="Spa Retreat">
+                    <img src="images/photo15.webp" alt="Spa retreat" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Spa Retreat</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="15" data-category="dining" data-caption="Resort">
+                    <img src="images/photo16.webp" alt="Resort view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Resort </span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="16" data-category="nature" data-caption="Bar">
+                    <img src="images/photo17.webp" alt="Bar" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Bar</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--tall reveal-on-scroll" data-index="17" data-category="rooms" data-caption="Bar">
+                    <img src="images/photo18.webp" alt="Bar view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Bar </span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item reveal-on-scroll" data-index="18" data-category="spa" data-caption="Restaurant">
+                    <img src="images/photo19.webp" alt="Restaurant view" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Restaurant</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+                <figure class="gallery-item gallery-item--wide reveal-on-scroll" data-index="19" data-category="nature" data-caption="Check In">
+                    <img src="images/photo20.webp" alt="Check In" loading="lazy" />
+                    <div class="gallery-item__overlay">
+                        <div class="gallery-item__overlay-inner">
+                            <i class="fa-solid fa-expand"></i>
+                            <span>Check In</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item__shimmer"></div>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--accent">
+        <div class="container rooms-cta reveal-on-scroll">
+            <h2 class="section__title section__title--light">See it in person</h2>
+            <p class="section__subtitle section__subtitle--light">
+                Photos are just the beginning. Plan your visit and experience FK Resort &amp; Spa with all your senses.
+            </p>
+            <a href="index.html#contact" class="btn btn--primary">Plan Your Stay</a>
+        </div>
+    </section>
+
+     <!-- ============ GLOBAL FOOTER ============ -->
+<footer class="footer">
+    <div class="container">
+
+        <!-- TOP SECTION -->
+        <div class="footer__grid">
+
+            <!-- Brand -->
+            <div class="footer__col">
+                <div class="footer__brand">
+                    <span class="logo__mark logo__mark--small">LT</span>
+                    <div>
+                        <span class="footer__brand-name">Lone Travels</span>
+                        <span class="footer__brand-sub">Lone Resort & Spa</span>
+                    </div>
+                </div>
+
+                <p class="footer__description">
+                    A luxury escape at the Nyeri–Nanyuki junction offering premium rooms,
+                    adventure activities, fine dining and unforgettable experiences.
+                </p>
+
+                <div class="footer__socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+               <!-- Quick Links -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="events.html">Events</a></li>
+                      <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                  
+                    
+                </ul>
+            </div>
+
+            <!-- Experiences -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Experiences</h4>
+                <ul class="footer__links">
+                    <li><a href="activities.html">Water Park</a></li>
+                    <li><a href="activities.html">Quad Biking</a></li>
+                    <li><a href="activities.html">Paintball</a></li>
+                    <li><a href="activities.html">Go-Kart</a></li>
+                    <li><a href="dining.html">Fine Dining</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Contact Us</h4>
+
+                <a href="tel:+254700000000" class="footer__contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    +254 700 000 000
+                </a>
+
+                <a href="mailto:stay@lonetravels.co.ke" class="footer__contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    stay@lonetravels.co.ke
+                </a>
+
+                <div class="footer__contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Nyeri – Nanyuki Junction, Kenya
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="footer__divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer__bottom">
+            <span>&copy; <span id="year"></span> Lone Travels · All rights reserved.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <div class="lightbox__backdrop" id="lbBackdrop"></div>
+        <div class="lightbox__panel">
+            <div class="lightbox__toolbar">
+                <div class="lightbox__meta">
+                    <span class="lightbox__caption" id="lbCaption"></span>
+                    <span class="lightbox__counter" id="lbCounter"></span>
+                </div>
+                <div class="lightbox__controls">
+                    <button class="lightbox__ctrl-btn lightbox__ctrl-btn--zoom" id="lbZoom" aria-label="Zoom image">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </button>
+                    <button class="lightbox__ctrl-btn lightbox__ctrl-btn--close" id="lbClose" aria-label="Close gallery">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="lightbox__stage">
+                <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <div class="lightbox__img-wrap" id="lbImgWrap">
+                    <img class="lightbox__image" id="lbImg" src="" alt="" />
+                    <div class="lightbox__loader" id="lbLoader">
+                        <div class="lightbox__spinner"></div>
+                    </div>
+                </div>
+                <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="lightbox__filmstrip" id="lbFilmstrip"></div>
+        </div>
+    </div>
+
+    <script>
+/* ============================================================
+   Lone Travels | FK Resort & Spa — Gallery JS
+   Cursor glow · Particles · Scroll reveal · Filters · Lightbox
+   ============================================================ */
+(function () {
+    'use strict';
+
+    /* ---- FOOTER YEAR ---------------------------------------- */
+    const yearEl = document.getElementById('year_gallery');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    /* ---- MOBILE NAV ----------------------------------------- */
+    const navToggle = document.querySelector('.nav__toggle');
+    const navList   = document.querySelector('.nav__list');
+    if (navToggle && navList) {
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('nav__toggle--open');
+            navList.classList.toggle('nav__list--open');
+        });
+    }
+
+    /* ---- CURSOR GLOW ---------------------------------------- */
+    const cursorGlow = document.getElementById('cursorGlow');
+    if (cursorGlow) {
+        document.addEventListener('mousemove', (e) => {
+            cursorGlow.style.transform =
+                `translate(calc(${e.clientX}px - 50%), calc(${e.clientY}px - 50%))`;
+        });
+    }
+
+    /* ---- FLOATING PARTICLES --------------------------------- */
+    (function spawnParticles() {
+        const container = document.getElementById('particles');
+        if (!container) return;
+        for (let i = 0; i < 22; i++) {
+            const p        = document.createElement('div');
+            const size     = Math.random() * 4 + 2;
+            const left     = Math.random() * 100;
+            const duration = Math.random() * 18 + 10;
+            const delay    = Math.random() * 14;
+            p.classList.add('particle');
+            p.style.cssText = `width:${size}px;height:${size}px;left:${left}%;bottom:-10px;animation-duration:${duration}s;animation-delay:${delay}s;`;
+            container.appendChild(p);
+        }
+    })();
+
+    /* ---- SCROLL REVEAL -------------------------------------- */
+    const revealObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.12 }
+    );
+    document.querySelectorAll('.reveal-on-scroll').forEach((el) => revealObserver.observe(el));
+
+    /* ---- FILTER BAR ----------------------------------------- */
+    const filterBtns   = document.querySelectorAll('.filter-btn');
+    const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+
+    filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            filterBtns.forEach((b) => b.classList.remove('filter-btn--active'));
+            btn.classList.add('filter-btn--active');
+            const filter = btn.dataset.filter;
+            galleryItems.forEach((item) => {
+                const matches = filter === 'all' || (item.dataset.category || '') === filter;
+                item.classList.toggle('gallery-item--hidden',  !matches);
+                item.classList.toggle('gallery-item--visible', matches);
+            });
+        });
+    });
+
+    /* ---- LIGHTBOX ------------------------------------------- */
+    const lightbox    = document.getElementById('lightbox');
+    const lbBackdrop  = document.getElementById('lbBackdrop');
+    const lbImg       = document.getElementById('lbImg');
+    const lbLoader    = document.getElementById('lbLoader');
+    const lbCaption   = document.getElementById('lbCaption');
+    const lbCounter   = document.getElementById('lbCounter');
+    const lbPrev      = document.getElementById('lbPrev');
+    const lbNext      = document.getElementById('lbNext');
+    const lbClose     = document.getElementById('lbClose');
+    const lbZoom      = document.getElementById('lbZoom');
+    const lbFilmstrip = document.getElementById('lbFilmstrip');
+
+    const imgData = galleryItems.map((item) => ({
+        src:     item.querySelector('img').src,
+        alt:     item.querySelector('img').alt,
+        caption: item.dataset.caption || '',
+    }));
+
+    let currentIndex = 0;
+    let isZoomed     = false;
+    let isAnimating  = false;
+
+    /* Build filmstrip */
+    imgData.forEach((data, i) => {
+        const thumb = document.createElement('div');
+        thumb.classList.add('lightbox__thumb');
+        thumb.dataset.index = i;
+        const img = document.createElement('img');
+        img.src     = data.src;
+        img.alt     = data.caption;
+        img.loading = 'lazy';
+        thumb.appendChild(img);
+        thumb.addEventListener('click', () => navigateTo(i, 'none'));
+        lbFilmstrip.appendChild(thumb);
+    });
+
+    function updateFilmstrip(index) {
+        const thumbs = Array.from(lbFilmstrip.querySelectorAll('.lightbox__thumb'));
+        thumbs.forEach((t, i) => t.classList.toggle('lightbox__thumb--active', i === index));
+        const active = thumbs[index];
+        if (active) active.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+    }
+
+    function showLoader(show) {
+        lbLoader.classList.toggle('lightbox__loader--hidden', !show);
+    }
+
+    function loadImage(index, direction) {
+        const data = imgData[index];
+        if (!data) return;
+
+        showLoader(true);
+        lbImg.classList.remove('lightbox__image--loaded');
+
+        if (isZoomed) {
+            lbImg.classList.remove('lightbox__image--zoomed');
+            isZoomed = false;
+            lbZoom.querySelector('i').className = 'fa-solid fa-magnifying-glass-plus';
+        }
+
+        if (direction === 'next') lbImg.classList.add('lightbox__image--exit-left');
+        if (direction === 'prev') lbImg.classList.add('lightbox__image--exit-right');
+
+        setTimeout(() => {
+            lbImg.src = data.src;
+            lbImg.alt = data.alt;
+            lbCaption.textContent = data.caption;
+            lbCounter.textContent = `${index + 1} of ${imgData.length}`;
+            updateFilmstrip(index);
+            lbImg.classList.remove('lightbox__image--exit-left', 'lightbox__image--exit-right');
+
+            lbImg.onload = () => {
+                showLoader(false);
+                lbImg.classList.add('lightbox__image--loaded');
+                if (direction === 'next') {
+                    lbImg.classList.add('lightbox__image--enter-left');
+                    setTimeout(() => lbImg.classList.remove('lightbox__image--enter-left'), 350);
+                } else if (direction === 'prev') {
+                    lbImg.classList.add('lightbox__image--enter-right');
+                    setTimeout(() => lbImg.classList.remove('lightbox__image--enter-right'), 350);
+                }
+                isAnimating = false;
+            };
+            if (lbImg.complete) lbImg.onload();
+        }, direction === 'none' ? 0 : 160);
+    }
+
+    function navigateTo(index, direction) {
+        if (isAnimating) return;
+        isAnimating  = true;
+        currentIndex = index;
+        loadImage(currentIndex, direction);
+    }
+
+    function openLightbox(index) {
+        currentIndex = index;
+        lightbox.classList.add('lightbox--open');
+        document.body.style.overflow = 'hidden';
+        loadImage(currentIndex, 'none');
+    }
+
+    function closeLightbox() {
+        lightbox.classList.remove('lightbox--open');
+        document.body.style.overflow = '';
+        lbImg.classList.remove('lightbox__image--zoomed');
+        isZoomed = false;
+    }
+
+    /* Open on item click */
+    galleryItems.forEach((item, i) => item.addEventListener('click', () => openLightbox(i)));
+
+    /* Nav */
+    lbPrev.addEventListener('click', () => navigateTo((currentIndex - 1 + imgData.length) % imgData.length, 'prev'));
+    lbNext.addEventListener('click', () => navigateTo((currentIndex + 1) % imgData.length, 'next'));
+
+    /* Close */
+    lbClose.addEventListener('click', closeLightbox);
+    lbBackdrop.addEventListener('click', closeLightbox);
+
+    /* Zoom */
+    function toggleZoom() {
+        isZoomed = !isZoomed;
+        lbImg.classList.toggle('lightbox__image--zoomed', isZoomed);
+        lbZoom.querySelector('i').className = isZoomed
+            ? 'fa-solid fa-magnifying-glass-minus'
+            : 'fa-solid fa-magnifying-glass-plus';
+    }
+    lbZoom.addEventListener('click', toggleZoom);
+    lbImg.addEventListener('click', toggleZoom);
+
+    /* Keyboard */
+    window.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('lightbox--open')) return;
+        if (e.key === 'Escape')     closeLightbox();
+        if (e.key === 'ArrowRight') navigateTo((currentIndex + 1) % imgData.length, 'next');
+        if (e.key === 'ArrowLeft')  navigateTo((currentIndex - 1 + imgData.length) % imgData.length, 'prev');
+    });
+
+    /* Touch swipe */
+    let touchStartX = 0;
+    lightbox.addEventListener('touchstart', (e) => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+    lightbox.addEventListener('touchend', (e) => {
+        if (!lightbox.classList.contains('lightbox--open')) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) < 40) return;
+        dx < 0
+            ? navigateTo((currentIndex + 1) % imgData.length, 'next')
+            : navigateTo((currentIndex - 1 + imgData.length) % imgData.length, 'prev');
+    }, { passive: true });
+
+})();
+    </script>
+</body>
+</html>

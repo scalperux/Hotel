@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guest Reviews | Lone Travels</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+    <div class="container header__inner">
+        <div class="logo">
+            <span class="logo__mark">LT</span>
+            <div class="logo__text">
+                <span class="logo__title">Lone Travels</span>
+                <span class="logo__subtitle">FK Resort &amp; Spa</span>
+            </div>
+        </div>
+
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a href="index.html#hero" class="nav__link">Home</a></li>
+                <li><a href="index.html#about" class="nav__link">About</a></li>
+                <li><a href="rooms.html" class="nav__link">Rooms</a></li>
+                  <li><a href="dining.html" class="nav__link">Dining</a></li>
+                    <li><a href="events.html" class="nav__link">Events</a></li>
+                <li><a href="reviews.html" class="nav__link nav__link--btn">Reviews</a></li>
+                <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                <li><a href="activities.html" class="nav__link">Activities</a></li>
+                <li><a href="index.html#contact" class="nav__link">Contact</a></li>
+            </ul>
+
+            <!-- Mobile Menu Button -->
+            <button class="nav__toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </div>
+</header>
+
+<section class="reviews-hero">
+    <div class="reviews-hero__overlay"></div>
+    <div class="container reviews-hero__content">
+        <p class="reviews-hero__eyebrow">
+            <i class="fa-solid fa-star"></i> Verified Guest Experiences
+        </p>
+        <h1 class="reviews-hero__title">What Our <em>Guests</em> Say</h1>
+        <p class="reviews-hero__subtitle">
+            Real experiences. Genuine memories. Discover why guests return to FK Resort &amp; Spa again and again.
+        </p>
+        <div class="reviews-hero__score">
+            <span class="reviews-hero__score-num">4.8</span>
+            <div class="reviews-hero__score-detail">
+                <div class="reviews-hero__score-stars" id="heroStars"></div>
+                <span class="reviews-hero__score-label">
+                    <span id="reviewCount">0</span> verified reviews
+                </span>
+            </div>
+        </div>
+    </div>
+    <div class="reviews-hero__scroll" aria-hidden="true"></div>
+</section>
+
+<section class="reviews-intro reveal-on-scroll">
+    <div class="container">
+        <p class="reviews-intro__label">
+            <i class="fa-solid fa-quote-left"></i> Guest Testimonials
+        </p>
+        <h2 class="reviews-intro__title">Stories from Our Guests</h2>
+        <p class="reviews-intro__sub">
+            Every visit leaves a story worth telling. Here are a few of our favourites.
+        </p>
+    </div>
+</section>
+
+<section class="section section--light">
+    <div class="container">
+        <div class="reviews-grid">
+
+            <article class="review-card review-card--featured reveal-on-scroll">
+                <div class="review-card__body">
+                    <div class="review-stars" data-rating="5"></div>
+                    <p class="review-card__quote">
+                        "From the moment we arrived, FK Resort felt like a world apart. The staff remembered
+                        our names, the food was extraordinary, and waking up to those views every morning
+                        was something I'll carry with me forever. This is not just a resort — it's a feeling."
+                    </p>
+                </div>
+                <div class="review-profile">
+                    <img src="images/review1.jpg" alt="Grace M." />
+                    <div class="review-profile__text">
+                        <strong>Grace M.</strong>
+                        <span><i class="fa-solid fa-location-dot"></i> Nairobi, Kenya</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="review-card reveal-on-scroll">
+                <div class="review-stars" data-rating="4.5"></div>
+                <p class="review-card__quote">
+                    "Rooms were immaculate and spacious. The dining experience genuinely exceeded our
+                    expectations — the sunset dinner on the terrace was a highlight of our whole trip."
+                </p>
+                <div class="review-profile">
+                    <img src="images/review2.jpg" alt="David O." />
+                    <div class="review-profile__text">
+                        <strong>David O.</strong>
+                        <span><i class="fa-solid fa-location-dot"></i> Mombasa, Kenya</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="review-card reveal-on-scroll">
+                <div class="review-stars" data-rating="5"></div>
+                <p class="review-card__quote">
+                    "Paintball and quad biking were incredible — the team made it so fun.
+                    Easily the best weekend getaway I've had in years."
+                </p>
+                <div class="review-profile">
+                    <img src="images/review3.jpg" alt="Sharon K." />
+                    <div class="review-profile__text">
+                        <strong>Sharon K.</strong>
+                        <span><i class="fa-solid fa-location-dot"></i> Kisumu, Kenya</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="review-card reveal-on-scroll">
+                <div class="review-stars" data-rating="5"></div>
+                <p class="review-card__quote">
+                    "The spa was beyond words. Peaceful, serene, completely restorative.
+                    Those sunset views from the balcony alone are worth the trip."
+                </p>
+                <div class="review-profile">
+                    <img src="images/review4.jpg" alt="James W." />
+                    <div class="review-profile__text">
+                        <strong>James W.</strong>
+                        <span><i class="fa-solid fa-location-dot"></i> London, UK</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="review-card reveal-on-scroll">
+                <div class="review-stars" data-rating="5"></div>
+                <p class="review-card__quote">
+                    "We celebrated our anniversary here and could not have chosen better. The attention
+                    to detail — from the room decor to the personalised welcome — was simply outstanding."
+                </p>
+                <div class="review-profile">
+                    <img src="images/review5.jpg" alt="Amina and Tariq" />
+                    <div class="review-profile__text">
+                        <strong>Amina &amp; Tariq</strong>
+                        <span><i class="fa-solid fa-location-dot"></i> Dubai, UAE</span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="review-platforms reveal-on-scroll">
+            <span class="platform-badge">
+                <i class="fa-brands fa-tripadvisor"></i> TripAdvisor — Excellent
+            </span>
+            <span class="platform-badge">
+                <i class="fa-solid fa-g"></i> Google — 4.8 / 5
+            </span>
+            <span class="platform-badge">
+                <i class="fa-brands fa-airbnb"></i> Airbnb — Guest Favourite
+            </span>
+            <span class="platform-badge">
+                <i class="fa-solid fa-star"></i>
+                <strong id="badgeCount">0</strong>&nbsp;Verified Reviews
+            </span>
+        </div>
+    </div>
+</section>
+
+<section class="section section--accent">
+    <div class="container rooms-cta reveal-on-scroll">
+        <h2 class="section__title section__title--light">Ready to Create Your Own Story?</h2>
+        <p class="section__subtitle section__subtitle--light">
+            Join thousands of happy guests who have made FK Resort &amp; Spa their favourite escape.
+        </p>
+        <a href="index.html#contact" class="btn btn--primary">Book Your Stay</a>
+    </div>
+</section>
+
+<!-- ============ GLOBAL FOOTER ============ -->
+<footer class="footer">
+    <div class="container">
+
+        <!-- TOP SECTION -->
+        <div class="footer__grid">
+
+            <!-- Brand -->
+            <div class="footer__col">
+                <div class="footer__brand">
+                    <span class="logo__mark logo__mark--small">LT</span>
+                    <div>
+                        <span class="footer__brand-name">Lone Travels</span>
+                        <span class="footer__brand-sub">Lone Resort & Spa</span>
+                    </div>
+                </div>
+
+                <p class="footer__description">
+                    A luxury escape at the Nyeri–Nanyuki junction offering premium rooms,
+                    adventure activities, fine dining and unforgettable experiences.
+                </p>
+
+                <div class="footer__socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+               <!-- Quick Links -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="events.html">Events</a></li>
+                      <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="activities.html">Activities</a></li>
+                  
+                    
+                </ul>
+            </div>
+
+            <!-- Experiences -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Experiences</h4>
+                <ul class="footer__links">
+                    <li><a href="activities.html">Water Park</a></li>
+                    <li><a href="activities.html">Quad Biking</a></li>
+                    <li><a href="activities.html">Paintball</a></li>
+                    <li><a href="activities.html">Go-Kart</a></li>
+                    <li><a href="dining.html">Fine Dining</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer__col">
+                <h4 class="footer__heading">Contact Us</h4>
+
+                <a href="tel:+254700000000" class="footer__contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    +254 700 000 000
+                </a>
+
+                <a href="mailto:stay@lonetravels.co.ke" class="footer__contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    stay@lonetravels.co.ke
+                </a>
+
+                <div class="footer__contact-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Nyeri – Nanyuki Junction, Kenya
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="footer__divider"></div>
+
+        <!-- Bottom -->
+        <div class="footer__bottom">
+            <span>&copy; <span id="year"></span> Lone Travels · All rights reserved.</span>
+            <div class="footer__bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Sitemap</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+    // Mobile nav
+    const navToggle = document.querySelector('.nav__toggle');
+    const navList   = document.querySelector('.nav__list');
+    if (navToggle && navList) {
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('nav__toggle--open');
+            navList.classList.toggle('nav__list--open');
+        });
+    }
+
+    // Footer year (global footer uses id="year")
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+    }
+
+    // Animated review count for hero + badge
+    function animateCount(els, target, duration) {
+        const start = performance.now();
+        function step(now) {
+            const progress = Math.min((now - start) / duration, 1);
+            const ease = 1 - Math.pow(1 - progress, 3);
+            const value = Math.round(ease * target).toLocaleString();
+            els.forEach(el => { if (el) el.textContent = value; });
+            if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+    }
+    animateCount(
+        [document.getElementById('reviewCount'), document.getElementById('badgeCount')],
+        1248,
+        2000
+    );
+
+    // Generate stars for each review card
+    function generateStars(container) {
+        const rating = parseFloat(container.dataset.rating);
+        let html = '';
+        for (let i = 1; i <= 5; i++) {
+            if (rating >= i)            html += '<i class="fa-solid fa-star"></i>';
+            else if (rating >= i - 0.5) html += '<i class="fa-solid fa-star-half-stroke"></i>';
+            else                        html += '<i class="fa-regular fa-star"></i>';
+        }
+        container.innerHTML = html;
+    }
+    document.querySelectorAll('.review-stars').forEach(generateStars);
+
+    // Hero stars (fixed 4.5)
+    const heroStars = document.getElementById('heroStars');
+    if (heroStars) {
+        heroStars.innerHTML =
+            '<i class="fa-solid fa-star"></i>'.repeat(4) +
+            '<i class="fa-solid fa-star-half-stroke"></i>';
+    }
+
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12 });
+
+    document
+        .querySelectorAll('.reveal-on-scroll, .review-card')
+        .forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
